@@ -19,8 +19,7 @@ const SAMPLE_STATE = {
     linkedin: "luketran",
     photoDataUrl: "",
   },
-  objective:
-    "I am currently pursuing a PhD with a research focus on AI Security. I want a CV builder that feels academic, clean, and fast to use. This starter project recreates the overall look-and-feel of the LaTeX template in a GitHub Pages friendly way.",
+  objective: "I am currently pursuing a PhD with a research focus on AI Security. I want a CV builder that feels academic, clean, and fast to use. This starter project recreates the overall look-and-feel of the LaTeX template in a GitHub Pages friendly way.",
   skills: [
     { label: "Orchestration", value: "Dagster" },
     { label: "Containerization", value: "Docker" },
