@@ -417,6 +417,7 @@ p {
   display: flex;
   justify-content: flex-end;
   flex-wrap: wrap;
+  column-gap: 2mm;
   line-height: 1;
 }
 
