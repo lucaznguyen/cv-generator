@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume Builder - GitHub Pages</title>
+    <meta
+      name="description"
+      content="A static resume builder with an A4 paginated preview, theme controls, and PDF-ready output for GitHub Pages."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&family=Source+Sans+3:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="editor-column screen-only">
+        <div class="panel sticky-panel">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">GitHub Pages • Static frontend</p>
+              <h1>Resume Builder</h1>
+              <p class="muted">
+                English UI, white page background by default, editable accent color, and an A4 paginated preview with page footers.
+              </p>
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <button class="btn btn-primary" id="printBtn" type="button">Print / Save PDF</button>
+            <button class="btn" id="exportJsonBtn" type="button">Export JSON</button>
+            <button class="btn" id="importJsonBtn" type="button">Import JSON</button>
+            <button class="btn btn-danger" id="resetBtn" type="button">Reset sample</button>
+            <input id="jsonFileInput" type="file" accept="application/json" hidden />
+          </div>
+
+          <div class="info-box">
+            <strong>Print tips</strong>
+            <span>
+              Use Chrome or Edge. In the print dialog choose <em>Save as PDF</em>, keep <em>Scale = 100%</em>, set <em>Margins = None</em>, and disable the browser’s own headers and footers.
+            </span>
+          </div>
+
+          <form id="editorForm" class="editor-form"></form>
+        </div>
+      </aside>
+
+      <main class="preview-column">
+        <div class="preview-toolbar screen-only">
+          <div>
+            <strong>A4 paginated preview</strong>
+            <span class="muted">Pages, footers, and page numbers are generated before print.</span>
+          </div>
+          <div class="preview-badge" id="pageCountBadge">0 pages</div>
+        </div>
+        <div class="preview-stage">
+          <div id="cvPreview" class="cv-preview"></div>
+        </div>
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

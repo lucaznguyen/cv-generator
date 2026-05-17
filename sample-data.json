@@ -1,0 +1,234 @@
+{
+  "theme": {
+    "accentColor": "#d43a25"
+  },
+  "settings": {
+    "footerTitle": "Resume",
+    "footerDate": ""
+  },
+  "header": {
+    "firstName": "Nguyen Tran Huu",
+    "lastName": "Thinh",
+    "position": "PhD Student",
+    "address": "VinUniversity, Vietnam",
+    "phone": "(+84) 335650367",
+    "email": "thinh.nth@vinuni.edu.vn",
+    "website": "www.fb.com/nguyentranhuu.thinh",
+    "linkedin": "lucaznguyen",
+    "photoDataUrl": ""
+  },
+  "objective": "I am currently pursuing a PhD at VinUniversity in Vietnam, with a research focus on AI Security. I have three years of experience working as a data scientist, where I have shown responsibility and skill. My work has given me various abilities, and I am excited to bring my mix of academic learning and practical know-how to a team that values innovation and data-driven solutions.",
+  "skills": [
+    {
+      "label": "Orchestration",
+      "value": "Dagster"
+    },
+    {
+      "label": "Containerization",
+      "value": "Docker"
+    },
+    {
+      "label": "Database",
+      "value": "MySQL, PostgreSQL, MongoDB, DBeaver"
+    },
+    {
+      "label": "Dashboard",
+      "value": "Power BI, Tableau"
+    },
+    {
+      "label": "Programming",
+      "value": "C, C++, Python, R, Matlab, Maple, LaTeX"
+    },
+    {
+      "label": "Languages",
+      "value": "Vietnamese, English, Chinese"
+    }
+  ],
+  "publications": [
+    {
+      "authors": "Thinh Nguyen, Phuc Nguyen, Van Nguyen, Linh Tran, Manh Le, Binh Nguyen",
+      "title": "Increased Query2Label (IQ) for Small Fine-grained Multi-label Classification",
+      "venue": "KSE",
+      "date": "2023",
+      "bullets": [
+        "This paper presents an effective solution to the aforementioned issues. The proposed technique queries the existence of a class label using Transformer decoders and the text embedding method to initiate the query. The new framework is simple, efficient, and consistently outperforms all preceding works on the FATHOMNET, FAIR1M, and DOTA datasets."
+      ]
+    },
+    {
+      "authors": "Thinh Nguyen, Trung Phan, Binh T. Nguyen, Khoa D Doan, Kok-Seng Wong",
+      "title": "HFedATM: Hierarchical Federated Domain Generalization via Optimal Transport and Regularized Mean Aggregation",
+      "venue": "CVPR Main Track",
+      "date": "2026",
+      "bullets": [
+        "Federated Learning (FL) trains a shared model without sharing raw data, but it struggles to scale due to reliance on a single central server. Hierarchical Federated Learning (HFL) improves scalability using intermediate nodes, yet still suffers from domain shift across clients and stations. We introduce Hierarchical Federated Domain Generalization (HFedDG) and propose HFedATM, a hierarchical aggregation method that aligns convolutional filters via Optimal Transport and merges models with a shrinkage-aware regularized mean. Experiments show improved performance, efficiency, and tighter generalization bounds."
+      ]
+    },
+    {
+      "authors": "Thinh Nguyen, Le Huy Khiem, Van-Tuan Tran, Khoa D Doan, Nitesh V Chawla, Kok-Seng Wong",
+      "title": "Onboarding Without Forgetting: Hypernetwork Personalization with Data-Free Replay for Personalized Federated Learning",
+      "venue": "CVPR Findings Track",
+      "date": "2026",
+      "bullets": [
+        "Federated Learning (FL) enables collaborative training without sharing raw data, but most Personalized FL methods assume static clients. We study a dynamic setting where new clients join incrementally while the task remains the same, creating challenges in preserving existing clients' performance and enabling knowledge transfer. We propose pFedDSH, a hypernetwork-based framework that generates personalized models using client embeddings. Batch-specific masks preserve prior knowledge, and a data-free replay strategy supports knowledge transfer without accessing private data. Experiments on CIFAR-10, CIFAR-100, and Tiny-ImageNet show that pFedDSH outperforms existing pFL and Federated Continual Learning methods."
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "role": "Research Assistant",
+      "organization": "VinUniversity",
+      "location": "Vietnam",
+      "date": "Mar. 2024 - Aug. 2024",
+      "bullets": [
+        "Joined research activities in the field of Federated Learning.",
+        "Communicated with teammates about the projects.",
+        "Skills including Python and Deep Learning."
+      ]
+    },
+    {
+      "role": "Teaching Assistant",
+      "organization": "AIDE Institute",
+      "location": "Vietnam",
+      "date": "Oct. 2022 - Dec. 2023",
+      "bullets": [
+        "Proposed the outline for a new course named \"Mathematics Foundation in Data Science\" covering Linear Algebra and Calculus.",
+        "Used R to demonstrate real statistical problems to students.",
+        "Skills including Python, R, Advanced Statistics, Advanced Linear Algebra, and Calculus."
+      ]
+    },
+    {
+      "role": "Data Scientist",
+      "organization": "Shanghai Jiao Tong University",
+      "location": "Shanghai, China",
+      "date": "Aug. 2022 - Jan. 2023",
+      "bullets": [
+        "Built medical models using Python with EHR datasets for hospitals.",
+        "Synthesized state-of-the-art papers and data for medical purposes.",
+        "Skills including Python, Deep Learning with PyTorch and TensorFlow, and Time Series Analysis."
+      ]
+    },
+    {
+      "role": "AI Researcher",
+      "organization": "Vietnam National University Ho Chi Minh City, University of Science",
+      "location": "Ho Chi Minh City, Vietnam",
+      "date": "Jun. 2020 - May. 2022",
+      "bullets": [
+        "Examined continual learning approaches and contributed to coding, utility updates, and reporting.",
+        "Worked on coding and debugging for a medical mask-detection application built with YOLOv8.",
+        "Skills including Python, Object Detection, Continual Learning, and Transfer Learning."
+      ]
+    }
+  ],
+  "honorGroups": [
+    {
+      "title": "International",
+      "items": [
+        {
+          "year": "2025",
+          "award": "Meritorious Award",
+          "event": "SIMIODE Challenge Using Differential Equations Modeling",
+          "location": "Canada"
+        },
+        {
+          "year": "2024",
+          "award": "Meritorious Award",
+          "event": "SIMIODE Challenge Using Differential Equations Modeling",
+          "location": "Canada"
+        },
+        {
+          "year": "2023",
+          "award": "Meritorious Award",
+          "event": "SIMIODE Challenge Using Differential Equations Modeling",
+          "location": "Canada"
+        },
+        {
+          "year": "2023",
+          "award": "First Prize",
+          "event": "FathomNet: Out-of-sample detection in the deep ocean",
+          "location": "Canada"
+        },
+        {
+          "year": "2022",
+          "award": "Meritorious Award",
+          "event": "SIMIODE Challenge Using Differential Equations Modeling",
+          "location": "Canada"
+        }
+      ]
+    },
+    {
+      "title": "Domestic",
+      "items": [
+        {
+          "year": "2019",
+          "award": "Algebra Gold Medal",
+          "event": "Vietnam Mathematical Olympiad for Undergraduate Students",
+          "location": "Vietnam"
+        },
+        {
+          "year": "2019",
+          "award": "Calculus Silver Medal",
+          "event": "Vietnam Mathematical Olympiad for Undergraduate Students",
+          "location": "Vietnam"
+        },
+        {
+          "year": "2017",
+          "award": "Bronze Medal",
+          "event": "Vietnam Mathematical Olympiad",
+          "location": "Vietnam"
+        },
+        {
+          "year": "2016",
+          "award": "Gold Medal",
+          "event": "Le Hong Phong School Olympiad",
+          "location": "Vietnam"
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "role": "PhD in AI Security",
+      "organization": "VinUniversity",
+      "location": "Hanoi, Vietnam",
+      "date": "Aug. 2024 - Present",
+      "bullets": [
+        "Joined research activities in the field of AI Security.",
+        "Assisted with teaching AI courses."
+      ]
+    },
+    {
+      "role": "MSc in Data Science",
+      "organization": "Vietnam National University Ho Chi Minh City, University of Science",
+      "location": "Ho Chi Minh City, Vietnam",
+      "date": "Nov. 2021 - Jan. 2024",
+      "bullets": [
+        "Courses included Advanced Statistics, Advanced Machine Learning, and Advanced Data Mining.",
+        "Thesis title: Relationship between Transferability and Continual Learning.",
+        "Valedictorian of Data Science."
+      ]
+    },
+    {
+      "role": "B.S. in Mathematics and Computer Science",
+      "organization": "Vietnam National University Ho Chi Minh City, University of Science",
+      "location": "Ho Chi Minh City, Vietnam",
+      "date": "Aug. 2017 - May. 2021",
+      "bullets": [
+        "Courses included Statistics, Advanced Algebra, Advanced Calculus, and Data Management.",
+        "GPA: 4.0/4.0."
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "role": "President",
+      "organization": "Vietnamese Students' Association of VNUHCM-US",
+      "location": "Ho Chi Minh City, Vietnam",
+      "date": "Jun. 2020 - Jun. 2022",
+      "bullets": [
+        "Organized monthly events for students.",
+        "Connected students with scholarships and shared life experiences.",
+        "Managed and expanded the association."
+      ]
+    }
+  ]
+}
